@@ -7,120 +7,120 @@
     {
       "script": "atlantic.py",
       "returncode": 0,
-      "started_at": "2026-12-12T03:49:06.508956Z",
-      "ended_at": "2026-12-12T03:49:07.261215Z",
+      "started_at": "2026-12-12T19:01:51.146946Z",
+      "ended_at": "2026-12-12T19:01:51.625820Z",
       "stdout": "",
       "stderr": ""
     },
     {
       "script": "gallup.py",
       "returncode": 0,
-      "started_at": "2026-12-12T03:49:07.261243Z",
-      "ended_at": "2026-12-12T03:49:07.324897Z",
+      "started_at": "2026-12-12T19:01:51.625847Z",
+      "ended_at": "2026-12-12T19:01:51.677203Z",
       "stdout": "⚠️  Skipping parsing: gallup.py (site temporarily unavailable)\n✅ Stub RSS written: /home/runner/work/parser_en/parser_en/backend/../gallup.xml\n",
       "stderr": ""
     },
     {
       "script": "gq.py",
       "returncode": 0,
-      "started_at": "2026-12-12T03:49:07.324921Z",
-      "ended_at": "2026-12-12T03:49:10.184889Z",
+      "started_at": "2026-12-12T19:01:51.677221Z",
+      "ended_at": "2026-12-12T19:01:54.204779Z",
       "stdout": "",
       "stderr": ""
     },
     {
       "script": "macleans1.py",
       "returncode": 0,
-      "started_at": "2026-12-12T03:49:10.184916Z",
-      "ended_at": "2026-12-12T03:49:10.249695Z",
+      "started_at": "2026-12-12T19:01:54.204802Z",
+      "ended_at": "2026-12-12T19:01:54.255399Z",
       "stdout": "⚠️  Skipping parsing: macleans1.py (site temporarily unavailable)\n✅ Stub RSS written: /home/runner/work/parser_en/parser_en/backend/../macleans1.xml\n",
       "stderr": ""
     },
     {
       "script": "newyorker.py",
       "returncode": 0,
-      "started_at": "2026-12-12T03:49:10.249717Z",
-      "ended_at": "2026-12-12T03:49:10.932918Z",
+      "started_at": "2026-12-12T19:01:54.255418Z",
+      "ended_at": "2026-12-12T19:01:54.814485Z",
       "stdout": "",
       "stderr": ""
     },
     {
       "script": "nyt.py",
       "returncode": 0,
-      "started_at": "2026-12-12T03:49:10.932946Z",
-      "ended_at": "2026-12-12T03:49:11.360121Z",
+      "started_at": "2026-12-12T19:01:54.814510Z",
+      "ended_at": "2026-12-12T19:01:55.142431Z",
       "stdout": "",
       "stderr": ""
     },
     {
       "script": "nytmag.py",
       "returncode": 0,
-      "started_at": "2026-12-12T03:49:11.360146Z",
-      "ended_at": "2026-12-12T03:49:11.699138Z",
+      "started_at": "2026-12-12T19:01:55.142453Z",
+      "ended_at": "2026-12-12T19:01:55.400971Z",
       "stdout": "",
       "stderr": ""
     },
     {
       "script": "pitchfork.py",
       "returncode": 0,
-      "started_at": "2026-12-12T03:49:11.699169Z",
-      "ended_at": "2026-12-12T03:49:12.436664Z",
+      "started_at": "2026-12-12T19:01:55.400994Z",
+      "ended_at": "2026-12-12T19:01:55.916465Z",
       "stdout": "📰 Found 0 articles. Fetching dates...\n✅ pitchfork.xml generated successfully\n",
       "stderr": ""
     },
     {
       "script": "reuters.py",
       "returncode": 0,
-      "started_at": "2026-12-12T03:49:12.436691Z",
-      "ended_at": "2026-12-12T03:49:37.805680Z",
+      "started_at": "2026-12-12T19:01:55.916488Z",
+      "ended_at": "2026-12-12T19:02:20.787054Z",
       "stdout": "Collected 0 items\n",
       "stderr": ""
     },
     {
       "script": "semafor.py",
       "returncode": 0,
-      "started_at": "2026-12-12T03:49:37.805704Z",
-      "ended_at": "2026-12-12T03:49:38.256542Z",
+      "started_at": "2026-12-12T19:02:20.787079Z",
+      "ended_at": "2026-12-12T19:02:21.149800Z",
       "stdout": "",
       "stderr": ""
     },
     {
       "script": "vulture.py",
       "returncode": 0,
-      "started_at": "2026-12-12T03:49:38.256569Z",
-      "ended_at": "2026-12-12T03:49:38.780938Z",
+      "started_at": "2026-12-12T19:02:21.149825Z",
+      "ended_at": "2026-12-12T19:02:21.532254Z",
       "stdout": "",
       "stderr": ""
     },
     {
       "script": "wired.py",
       "returncode": 0,
-      "started_at": "2026-12-12T03:49:38.780964Z",
-      "ended_at": "2026-12-12T03:49:39.486321Z",
+      "started_at": "2026-12-12T19:02:21.532277Z",
+      "ended_at": "2026-12-12T19:02:22.004195Z",
       "stdout": "",
       "stderr": ""
     },
     {
       "script": "wp_internet.py",
       "returncode": 0,
-      "started_at": "2026-12-12T03:49:39.486348Z",
-      "ended_at": "2026-12-12T03:49:45.134155Z",
+      "started_at": "2026-12-12T19:02:22.004221Z",
+      "ended_at": "2026-12-12T19:02:28.386262Z",
       "stdout": "✅ RSS создан: /home/runner/work/parser_en/parser_en/wapo_internet.xml, статей собрано: 0\n",
       "stderr": ""
     },
     {
       "script": "wp_inv.py",
       "returncode": 0,
-      "started_at": "2026-12-12T03:49:45.134184Z",
-      "ended_at": "2026-12-12T03:49:49.884424Z",
+      "started_at": "2026-12-12T19:02:28.386286Z",
+      "ended_at": "2026-12-12T19:02:31.727306Z",
       "stdout": "RSS создан: /home/runner/work/parser_en/parser_en/wapo_inv.xml\n",
       "stderr": ""
     },
     {
       "script": "wp_tech.py",
       "returncode": 0,
-      "started_at": "2026-12-12T03:49:49.884450Z",
-      "ended_at": "2026-12-12T03:49:54.593219Z",
+      "started_at": "2026-12-12T19:02:31.727331Z",
+      "ended_at": "2026-12-12T19:02:35.306537Z",
       "stdout": "Добавлена статья: Tech in Your Life\nДобавлена статья: Your Data and Privacy\nДобавлена статья: Internet Access\nДобавлена статья: What's New\nДобавлена статья: Ethical Issues\n✅ RSS создан: /home/runner/work/parser_en/parser_en/wapo_tech.xml, статей собрано: 5\n",
       "stderr": ""
     }
